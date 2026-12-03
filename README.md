@@ -14,12 +14,12 @@ TestCollab is a test management tool. A team keeps its test cases there, runs th
 
 | Skill | What the agent does |
 |---|---|
-| `testcollab-qa` | Runs a test plan that exists, or tests a feature or a change in rounds (core, impact, full). Reports each result with evidence on its steps. |
+| `testcollab-qa` | Runs a test plan that exists. Or tests a new feature or a change in up to three rounds: first the feature, then what the change can affect, then the full set. Reports each result with evidence on its steps. |
 
-The skill is short on purpose. It tells the agent to read the guide at https://testcollab.com/agents.md and to follow one of two procedures there:
+The skill is short on purpose. It tells the agent to read the guide at https://testcollab.com/agents.md and to follow one of two sections there:
 
 - "Run a test plan with the MCP server", for a plan that exists.
-- "Loop 6: test a change in rounds", for a feature or a change before a release.
+- "Test a change in rounds", for a new feature or a change.
 
 So the procedure has one source, and the skill does not go out of date when the procedure changes.
 
@@ -73,9 +73,9 @@ Claude Code can keep a project skill with the name `verify` in `.claude/skills/v
 - Release: <release title, or none>
 
 When the feature is done, download https://testcollab.com/agents.md with curl
-and read the whole file. Then do "Loop 6: test a change in rounds" with these
-settings. Do it one time for the feature, not for each commit. Put the summary
-of the loop into the commit message.
+and read the whole file. Then do the section "Test a change in rounds" with
+these settings. Do it one time for the feature, not for each commit. Put the
+summary of the rounds into the commit message.
 ```
 
 Keep this block in the project, not in your personal skills folder. Its settings are for one project.

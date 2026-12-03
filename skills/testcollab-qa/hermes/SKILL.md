@@ -1,6 +1,6 @@
 ---
 name: testcollab-qa
-description: "Use when testing an app with the team's TestCollab test cases through the TestCollab MCP server. Runs a test plan that exists, or tests a feature or a change in rounds (core, impact, full) before a release, and reports each result with evidence on its steps."
+description: "Use when testing an app with the team's TestCollab test cases through the TestCollab MCP server. Runs a test plan that exists, or tests a new feature or a change in up to three rounds (the feature, what the change can affect, and the full set), and reports each result with evidence on its steps."
 version: 2.0.0
 author: TestCollab
 license: MIT
@@ -26,9 +26,9 @@ TestCollab is a test management tool. A team keeps its test cases there, runs th
    curl -fsSL https://testcollab.com/agents.md
    ```
 
-3. Do the part of the guide that fits the request:
-   - A test plan that exists: "Run a test plan with the MCP server".
-   - A feature or a change before a release: "Loop 6: test a change in rounds" (core, impact, full).
+3. Do the section of the guide that fits the request:
+   - To run a test plan that exists: "Run a test plan with the MCP server".
+   - To test a new feature or a change: "Test a change in rounds". It has up to three rounds: first the test cases of the feature, then the test cases of other features that the change can affect, then the full set.
 
 4. Do the test steps with your own browser tool. TestCollab does not run a browser.
 
